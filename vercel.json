@@ -1,0 +1,1 @@
+{"framework":null,"buildCommand":null,"installCommand":null,"outputDirectory":"public","rewrites":[{"source":"/api/catalog","destination":"/catalog.json"}],"headers":[{"source":"/api/catalog","headers":[{"key":"Cache-Control","value":"no-store"}]},{"source":"/catalog.json","headers":[{"key":"Cache-Control","value":"no-store"}]}]}
